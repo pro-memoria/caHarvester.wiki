@@ -1,4 +1,4 @@
-## “Progettazione di un sistema di interoperabilità tra sistemi informativi mediante protocollo OAI-PMH”
+### “Progettazione di un sistema di interoperabilità tra sistemi informativi mediante protocollo OAI-PMH”
 
 Il progetto è caratterizzato dalla realizzazione di un sistema di harvesting OAI-PMH di dati provenienti da sistemi aderenti che utilizzano CollectiveAccess, da eventuali altri software e dal provider OAI-PMH del SAN.
 
